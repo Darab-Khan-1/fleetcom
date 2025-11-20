@@ -1,0 +1,59 @@
+{
+    "cost": 9.008e-5,
+    "id": 1661840966795307,
+    "operator": {
+        "id": 52,
+        "name": "Cosmote",
+        "mnc": "01",
+        "country": {
+            "id": 77,
+            "mcc": "202",
+            "name": "Greece"
+        }
+    },
+    "organisation": {
+        "id": 1952,
+        "name": "e-techshop"
+    },
+    "tariff": {
+        "id": 557,
+        "name": "Regional Pro EUR",
+        "ratezone": {
+            "id": 3398,
+            "name": "Europe Basic"
+        }
+    },
+    "traffic_type": {
+        "id": 5,
+        "description": "Data"
+    },
+    "endpoint": {
+        "id": 12054516,
+        "name": "357544370959625",
+        "ip_address": "100.124.252.135",
+        "tags": "IQ SERVICE,FMT100,IQ2",
+        "imei": "3575443709596278",
+        "balance": null
+    },
+    "imsi": "295050901654181",
+    "volume": {
+        "total": 0.001126,
+        "rx": 0.000512,
+        "tx": 0.000614
+    },
+    "start_timestamp": "2024-10-08T10:56:02.115Z",
+    "sim": {
+        "id": 4124459,
+        "iccid": "8988303000006362692",
+        "msisdn": "423663921277486",
+        "production_date": "2021-06-09T08:25:50Z"
+    },
+    "currency": {
+        "id": 1,
+        "code": "EUR",
+        "symbol": "\u20ac"
+    },
+    "end_timestamp": "2024-10-08T10:56:47.116Z",
+    "imsi_id": 12410769,
+    "session_id": "7c812fb2-3984-4d95-90fb-ee3225eefd16"
+}

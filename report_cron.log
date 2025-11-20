@@ -1,0 +1,410 @@
+Cron running at: 2025-07-11 09:20:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-11 09:20:01[INFO] Scheduled reports processing...
+2025-07-11 09:20:01[INFO] Processing 1 scheduled reports
+2025-07-11 09:20:01[INFO] Processing daily report: Historial (ID: 82)
+Cron running at: 2025-07-11 09:22:03
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-11 09:22:03[INFO] Scheduled reports processing...
+2025-07-11 09:22:03[INFO] Processing 1 scheduled reports
+2025-07-11 09:22:03[INFO] Processing daily report: Historial (ID: 82)
+Cron running at: 2025-07-11 09:23:39
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-11 09:23:39[INFO] Scheduled reports processing...
+2025-07-11 09:23:39[INFO] Processing 1 scheduled reports
+2025-07-11 09:23:39[INFO] Processing daily report: Historial (ID: 82)
+Cron running at: 2025-07-11 09:23:49
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-11 09:23:49[INFO] Scheduled reports processing...
+2025-07-11 09:23:49[INFO] Processing 1 scheduled reports
+2025-07-11 09:23:49[INFO] Processing daily report: Historial (ID: 82)
+2025-07-11 09:23:50[INFO] Report (25 files) sent to: mohid.azhar12@gmail.com
+2025-07-11 09:23:51[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-11 09:23:51
+2025-07-11 09:23:51[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-11 09:29:19
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-11 09:29:19[INFO] Scheduled reports processing...
+2025-07-11 09:29:19[INFO] Processing 1 scheduled reports
+2025-07-11 09:29:19[INFO] Processing daily report: Historial (ID: 82)
+2025-07-11 09:29:20[INFO] Report (25 files) sent to: mohid.azhar12@gmail.com
+2025-07-11 09:29:20[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-11 09:29:20
+2025-07-11 09:29:20[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-12 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-12 07:00:02[INFO] Scheduled reports processing...
+2025-07-12 07:00:02[INFO] Scheduled reports processing...
+2025-07-12 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-12 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-12 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-12 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-12 07:00:08[INFO] Report (25 files) sent to: mohid.azhar12@gmail.com
+2025-07-12 07:00:08[INFO] Report (25 files) sent to: mohid.azhar12@gmail.com
+2025-07-12 07:00:08[INFO] Daily reports sent and database updated
+2025-07-12 07:00:08[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-12 07:00:08
+2025-07-12 07:00:08[INFO] Scheduled reports processing completed
+2025-07-12 07:00:08[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-12 11:55:00
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-12 11:55:00[INFO] Scheduled reports processing...
+2025-07-12 11:55:00[INFO] Processing 1 scheduled reports
+Cron running completed: 2025-07-12 11:55:00
+2025-07-12 11:55:00[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-12 12:06:38
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-12 12:06:38[INFO] Scheduled reports processing...
+2025-07-12 12:06:38[INFO] Processing 1 scheduled reports
+Cron running completed: 2025-07-12 12:06:38
+2025-07-12 12:06:38[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-13 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-13 07:00:02[INFO] Scheduled reports processing...
+2025-07-13 07:00:02[INFO] Scheduled reports processing...
+2025-07-13 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-13 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-13 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-13 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-13 07:00:07[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-13 07:00:07[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-13 07:00:07[INFO] Daily reports sent and database updated
+2025-07-13 07:00:07[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-13 07:00:07
+2025-07-13 07:00:07[INFO] Scheduled reports processing completed
+2025-07-13 07:00:07[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-14 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-14 07:00:01[INFO] Scheduled reports processing...
+2025-07-14 07:00:01[INFO] Scheduled reports processing...
+2025-07-14 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-14 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-14 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-14 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-14 07:00:10[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-14 07:00:10[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-14 07:00:10[INFO] Daily reports sent and database updated
+2025-07-14 07:00:10[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-14 07:00:10
+2025-07-14 07:00:10[INFO] Scheduled reports processing completed
+2025-07-14 07:00:10[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-15 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-15 07:00:02[INFO] Scheduled reports processing...
+2025-07-15 07:00:02[INFO] Scheduled reports processing...
+2025-07-15 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-15 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-15 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-15 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-15 07:00:10[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-15 07:00:10[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-15 07:00:10[INFO] Daily reports sent and database updated
+2025-07-15 07:00:10[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-15 07:00:10
+2025-07-15 07:00:10[INFO] Scheduled reports processing completed
+2025-07-15 07:00:10[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-16 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-16 07:00:01[INFO] Scheduled reports processing...
+2025-07-16 07:00:01[INFO] Scheduled reports processing...
+2025-07-16 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-16 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-16 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-16 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-16 07:00:07[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-16 07:00:07[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-16 07:00:07[INFO] Daily reports sent and database updated
+2025-07-16 07:00:07[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-16 07:00:07
+2025-07-16 07:00:07[INFO] Scheduled reports processing completed
+2025-07-16 07:00:07[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-17 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-17 07:00:02[INFO] Scheduled reports processing...
+2025-07-17 07:00:02[INFO] Scheduled reports processing...
+2025-07-17 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-17 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-17 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-17 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-17 07:00:07[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-17 07:00:07[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-17 07:00:07[INFO] Daily reports sent and database updated
+2025-07-17 07:00:07[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-17 07:00:07
+2025-07-17 07:00:07[INFO] Scheduled reports processing completed
+2025-07-17 07:00:07[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-18 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-18 07:00:01[INFO] Scheduled reports processing...
+2025-07-18 07:00:01[INFO] Scheduled reports processing...
+2025-07-18 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-18 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-18 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-18 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-18 07:00:06[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-18 07:00:06[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-18 07:00:06[INFO] Daily reports sent and database updated
+2025-07-18 07:00:06[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-18 07:00:06
+2025-07-18 07:00:06[INFO] Scheduled reports processing completed
+2025-07-18 07:00:06[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-19 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-19 07:00:01[INFO] Scheduled reports processing...
+2025-07-19 07:00:01[INFO] Scheduled reports processing...
+2025-07-19 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-19 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-19 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-19 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-19 07:00:08[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-19 07:00:08[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-19 07:00:08[INFO] Daily reports sent and database updated
+2025-07-19 07:00:08[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-19 07:00:08
+2025-07-19 07:00:08[INFO] Scheduled reports processing completed
+2025-07-19 07:00:08[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-20 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-20 07:00:01[INFO] Scheduled reports processing...
+2025-07-20 07:00:01[INFO] Scheduled reports processing...
+2025-07-20 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-20 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-20 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-20 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-20 07:00:05[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-20 07:00:05[INFO] Report (25 files) sent to: alertasdegps@gmail.com
+2025-07-20 07:00:05[INFO] Daily reports sent and database updated
+2025-07-20 07:00:05[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-20 07:00:05
+2025-07-20 07:00:05[INFO] Scheduled reports processing completed
+2025-07-20 07:00:05[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-21 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-21 07:00:02[INFO] Scheduled reports processing...
+2025-07-21 07:00:02[INFO] Scheduled reports processing...
+2025-07-21 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-21 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-21 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-21 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-21 07:00:06[ERROR] Email send failed: SMTP Error: Could not authenticate.
+2025-07-21 07:00:06[ERROR] Email send failed: SMTP Error: Could not authenticate.
+Cron running completed: 2025-07-21 07:00:06
+2025-07-21 07:00:06[INFO] Scheduled reports processing completed
+2025-07-21 07:00:06[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-22 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-22 07:00:02[INFO] Scheduled reports processing...
+2025-07-22 07:00:02[INFO] Scheduled reports processing...
+2025-07-22 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-22 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-22 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-22 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-22 07:00:07[ERROR] Email send failed: SMTP Error: Could not authenticate.
+2025-07-22 07:00:07[ERROR] Email send failed: SMTP Error: Could not authenticate.
+Cron running completed: 2025-07-22 07:00:07
+2025-07-22 07:00:07[INFO] Scheduled reports processing completed
+2025-07-22 07:00:07[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-23 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-23 07:00:02[INFO] Scheduled reports processing...
+2025-07-23 07:00:02[INFO] Scheduled reports processing...
+2025-07-23 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-23 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-23 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-23 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-23 07:00:07[ERROR] Email send failed: SMTP Error: Could not authenticate.
+2025-07-23 07:00:07[ERROR] Email send failed: SMTP Error: Could not authenticate.
+Cron running completed: 2025-07-23 07:00:07
+2025-07-23 07:00:07[INFO] Scheduled reports processing completed
+2025-07-23 07:00:07[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-24 07:00:02
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-24 07:00:03[INFO] Scheduled reports processing...
+2025-07-24 07:00:03[INFO] Scheduled reports processing...
+2025-07-24 07:00:03[INFO] Processing 1 scheduled reports
+2025-07-24 07:00:03[INFO] Processing 1 scheduled reports
+2025-07-24 07:00:03[INFO] Processing daily report: Historial (ID: 82)
+2025-07-24 07:00:03[INFO] Processing daily report: Historial (ID: 82)
+2025-07-24 07:00:07[ERROR] Email send failed: SMTP Error: Could not authenticate.
+2025-07-24 07:00:07[ERROR] Email send failed: SMTP Error: Could not authenticate.
+Cron running completed: 2025-07-24 07:00:07
+2025-07-24 07:00:07[INFO] Scheduled reports processing completed
+2025-07-24 07:00:07[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-25 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-25 07:00:01[INFO] Scheduled reports processing...
+2025-07-25 07:00:01[INFO] Scheduled reports processing...
+2025-07-25 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-25 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-25 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-25 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-25 07:00:04[INFO] Report (24 files) sent to: alertasdegps@gmail.com
+2025-07-25 07:00:04[INFO] Report (24 files) sent to: alertasdegps@gmail.com
+2025-07-25 07:00:04[INFO] Daily reports sent and database updated
+2025-07-25 07:00:04[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-25 07:00:04
+2025-07-25 07:00:04[INFO] Scheduled reports processing completed
+2025-07-25 07:00:04[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-26 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-26 07:00:01[INFO] Scheduled reports processing...
+2025-07-26 07:00:01[INFO] Scheduled reports processing...
+2025-07-26 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-26 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-26 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-26 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-26 07:00:04[INFO] Report (24 files) sent to: alertasdegps@gmail.com
+2025-07-26 07:00:04[INFO] Report (24 files) sent to: alertasdegps@gmail.com
+2025-07-26 07:00:04[INFO] Daily reports sent and database updated
+2025-07-26 07:00:04[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-26 07:00:04
+2025-07-26 07:00:04[INFO] Scheduled reports processing completed
+2025-07-26 07:00:04[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-27 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-27 07:00:01[INFO] Scheduled reports processing...
+2025-07-27 07:00:01[INFO] Scheduled reports processing...
+2025-07-27 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-27 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-27 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-27 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-27 07:00:04[INFO] Report (24 files) sent to: alertasdegps@gmail.com
+2025-07-27 07:00:04[INFO] Report (24 files) sent to: alertasdegps@gmail.com
+2025-07-27 07:00:04[INFO] Daily reports sent and database updated
+2025-07-27 07:00:04[INFO] Daily reports sent and database updated
+Cron running completed: 2025-07-27 07:00:04
+2025-07-27 07:00:04[INFO] Scheduled reports processing completed
+2025-07-27 07:00:04[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-28 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-28 07:00:01[INFO] Scheduled reports processing...
+2025-07-28 07:00:01[INFO] Scheduled reports processing...
+2025-07-28 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-28 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-28 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-28 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-28 07:00:02[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-07-28 07:00:02[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+Cron running completed: 2025-07-28 07:00:02
+2025-07-28 07:00:02[INFO] Scheduled reports processing completed
+2025-07-28 07:00:02[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-29 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-29 07:00:01[INFO] Scheduled reports processing...
+2025-07-29 07:00:01[INFO] Scheduled reports processing...
+2025-07-29 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-29 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-29 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-29 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-29 07:00:03[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-07-29 07:00:03[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+Cron running completed: 2025-07-29 07:00:03
+2025-07-29 07:00:03[INFO] Scheduled reports processing completed
+2025-07-29 07:00:03[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-30 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-30 07:00:02[INFO] Scheduled reports processing...
+2025-07-30 07:00:02[INFO] Scheduled reports processing...
+2025-07-30 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-30 07:00:02[INFO] Processing 1 scheduled reports
+2025-07-30 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-30 07:00:02[INFO] Processing daily report: Historial (ID: 82)
+2025-07-30 07:00:05[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-07-30 07:00:05[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+Cron running completed: 2025-07-30 07:00:05
+2025-07-30 07:00:05[INFO] Scheduled reports processing completed
+2025-07-30 07:00:05[INFO] Scheduled reports processing completed
+Cron running at: 2025-07-31 07:00:01
+Step 2: Before init.php
+Step 3: After init.php
+Step 4: After fn_reports.gen.php
+Step 5: After config.custom.php
+2025-07-31 07:00:01[INFO] Scheduled reports processing...
+2025-07-31 07:00:01[INFO] Scheduled reports processing...
+2025-07-31 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-31 07:00:01[INFO] Processing 1 scheduled reports
+2025-07-31 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-31 07:00:01[INFO] Processing daily report: Historial (ID: 82)
+2025-07-31 07:00:03[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2025-07-31 07:00:03[ERROR] Email send failed: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+Cron running completed: 2025-07-31 07:00:03
+2025-07-31 07:00:03[INFO] Scheduled reports processing completed
+2025-07-31 07:00:03[INFO] Scheduled reports processing completed

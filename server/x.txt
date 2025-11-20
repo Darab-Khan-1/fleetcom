@@ -1,0 +1,1 @@
+UserTimezone: + 2 hour<br>Daylight Saving: true<br>Daylight Time Starts: 03-26 01:00<br>Daylight Time Ends: 10-29 01:00<br>Server Time: 2024-10-12 11:34:45<br>Current time of USER: 2024-10-12 14:34:45<br>From Date 2024-10-12<br>To Date 2024-10-13<br><pre>Today's Mileage Data: From Date (UTC)2024-10-11 21:00:00<br>To Date (UTC)2024-10-12 21:00:00<br>

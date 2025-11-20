@@ -1,0 +1,1 @@
+UPDATE gs_objects SET data_volume = '0.001126', data_cost = '9.008E-5', data_cost_currency = 'EUR', data_connection_time = CURRENT_TIME WHERE imei = '357544370959625'

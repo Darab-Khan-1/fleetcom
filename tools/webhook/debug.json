@@ -1,0 +1,85 @@
+[
+    {
+        "id": 1683386204569634,
+        "timestamp": "2024-10-23T16:28:59.873Z",
+        "event_source": {
+            "id": 0,
+            "description": "Network"
+        },
+        "event_severity": {
+            "id": 0,
+            "description": "INFO"
+        },
+        "event_type": {
+            "id": 3,
+            "description": "Create PDP Context"
+        },
+        "organisation": {
+            "id": 1952,
+            "name": "e-techshop"
+        },
+        "user": null,
+        "alert": false,
+        "description": "New PDP Context successfully activated with SGSN CP=193.16.219.187, DP=193.16.219.0.",
+        "endpoint": {
+            "id": 14735742,
+            "name": "RIBCO TENDER",
+            "ip_address": "100.124.253.142",
+            "tags": "SPANOPOULOS",
+            "imei": "3506120754426878"
+        },
+        "sim": {
+            "id": 6806890,
+            "iccid": "8988303000009039552",
+            "msisdn": "423663940211394",
+            "production_date": "2023-05-02T08:39:37Z"
+        },
+        "imsi": {
+            "id": 20919452,
+            "imsi": "295050903605881",
+            "import_date": "2023-05-02T08:39:37Z"
+        },
+        "detail": {
+            "country": {
+                "mcc": "202",
+                "name": "Greece",
+                "country_code": "30",
+                "iso_code": "gr",
+                "id": 77
+            },
+            "id": 52,
+            "session_id": "df86322a-993a-4d8e-a0cc-f8f9c5748484",
+            "pdp_context": {
+                "breakout_ip": "185.57.216.34",
+                "rac": null,
+                "sgsn_control_plane_ip_address": "193.16.219.187",
+                "rat_type": 2,
+                "tx_teid_data_plane": 1078934801,
+                "region": "eu-west-1",
+                "apn": "em",
+                "tx_teid_control_plane": 1078934801,
+                "tunnel_created": "2024-10-23T16:28:59",
+                "ggsn_data_plane_ip_address": "185.57.218.104",
+                "sgsn_data_plane_ip_address": "193.16.219.0",
+                "rx_teid": 3675721558,
+                "ci": 22478,
+                "imsi": "295050903605881",
+                "lac": 2634,
+                "mcc": "202",
+                "sac": null,
+                "ggsn_control_plane_ip_address": "185.57.216.181",
+                "mnc": "01",
+                "nsapi": 5,
+                "ue_ip_address": "100.124.253.142",
+                "imeisv": "3506120754426878",
+                "pdp_context_id": 3675721558,
+                "gtp_version": 1,
+                "operator_id": "52",
+                "tariff_profile_id": "1759",
+                "ratezone_id": "3398",
+                "tariff_id": "557"
+            },
+            "name": "Cosmote"
+        }
+    }
+]
