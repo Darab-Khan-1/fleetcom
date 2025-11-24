@@ -1,0 +1,22 @@
+{
+    "event_id": "2787788",
+    "user_id": "1103",
+    "type": "zone_out",
+    "event_desc": "Parking (\u0395\u039b\u0395\u039d\u0397fence_lock)",
+    "notify_system": "true,true,false,alarm1.mp3",
+    "notify_push": "true",
+    "notify_arrow": "false",
+    "notify_arrow_color": "arrow_yellow",
+    "notify_ohc": "false",
+    "notify_ohc_color": "#FFFF00",
+    "imei": "864454072302361",
+    "name": "\u0395\u039b\u0395\u039d\u0397",
+    "dt_server": "2024-10-07 05:27:26",
+    "dt_tracker": "2024-10-07 05:27:22",
+    "lat": "36.724743",
+    "lng": "24.447238",
+    "altitude": "8",
+    "angle": "144",
+    "speed": "4",
+    "params": "{\"acc\":\"0\",\"alarm\":\"no\",\"distance\":\"21.69\",\"event\":\"0\",\"hours\":\"4885498780\",\"ignition\":\"0\",\"io113\":\"100\",\"io200\":\"0\",\"io69\":\"1\",\"io80\":\"5\",\"ip\":\"185.57.216.190\",\"motion\":\"1\",\"odometer\":\"7290215\",\"operator\":\"20201\",\"power\":\"26.594\",\"priority\":\"0\",\"rssi\":\"5\",\"sat\":\"54\",\"totalDistance\":\"22302587.36\"}"
+}
